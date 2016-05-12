@@ -12,4 +12,6 @@ The following programs need to be installed on a machine running Windows:
 - Microsoft Access 2013
 - PyODBC
 
-Download Python from https://www.python.org/downloads/ and install by running the executable.  Once the program has been installed, you should be able to open a DOS Command Prompt and run python.exe.
+Download Python from https://www.python.org/downloads/ and install by running the executable.  Once the program has been installed, you should be able to open a DOS Command Prompt and run:
+
+    python.exe
