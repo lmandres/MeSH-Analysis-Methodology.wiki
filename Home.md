@@ -1,4 +1,4 @@
-## Welcome to the MeSH Terms Analysis Methodology Wiki for SQLite on WinXP
+## Welcome to the MeSH Terms Analysis Methodology for SQLite on WinXP Wiki
 
 This page provides specific instructions on running the MeSH Terms Analysis Methodology Script described in _citation_.
 
