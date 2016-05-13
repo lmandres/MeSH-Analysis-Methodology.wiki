@@ -25,5 +25,6 @@ Open a DOS command prompt and type the following command:
 
     C:\SQLiteStudio\SQLiteStudio.exe C:\PubMed-Publications-Search-master\pubmed_db.sqlite
 
-In the opened database, right click on _tbl_Search_Persons_.  Select _Edit the table_ in the menu.  In the opened window, click the _Data_ tab to add the investigators into the table.  For each new row, a unique number needs to be entered for the columns _Search_Person_ID_ and _PERSON_ID_.
+In the opened database, right click on **tbl_Search_Persons**.  Select **Edit the table** in the menu.  In the opened window, click the **Data** tab to add the investigators into the table.  For each new row, a unique number needs to be entered for the columns **Search_Person_ID** and **PERSON_ID**.
 
+![SQLiteStudio Screen Shot](https://raw.githubusercontent.com/lmandres/MeSH-Analysis-Methodology/master/sqlitestudio_screenshot_1.PNG)
