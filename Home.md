@@ -35,4 +35,4 @@ Delete the pubmed_conf.xml in _C:\PubMed-Publications-Search-master_.  You can d
 
     del C:\PubMed-Publications-Search-master\pubmed_conf.xml
 
-Download the file at https://raw.githubusercontent.com/lmandres/MeSH-Analysis-Methodology/master/pubmed_conf.xml.  Save the file by right-clicking on the link and selecting **Save Link As**.
+Download the file at https://raw.githubusercontent.com/lmandres/MeSH-Analysis-Methodology/master/pubmed_conf.xml.  Save the file by right-clicking on the link, selecting **Save Link As**, and saving the file into _C:\PubMed-Publications-Search-master_.
