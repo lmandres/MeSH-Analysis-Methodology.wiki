@@ -31,8 +31,19 @@ In the opened database, right click on **tbl_Search_Persons**.  Select **Edit th
 
 ### Replace the pubmed_conf.xml in the PubMed Search Script directory
 
-Delete the pubmed_conf.xml in _C:\PubMed-Publications-Search-master_.  You can do this in the DOS command prompt by typing:
+Delete pubmed_conf.xml in _C:\PubMed-Publications-Search-master_.  You can do this in the DOS command prompt by typing:
 
     del C:\PubMed-Publications-Search-master\pubmed_conf.xml
 
 Download the file at https://raw.githubusercontent.com/lmandres/MeSH-Analysis-Methodology/master/pubmed_conf.xml.  Save the file by right-clicking on the link, selecting **Save Link As**, and saving the file into _C:\PubMed-Publications-Search-master_.
+
+### Execute the PubMed Search Script
+
+Type the following into the DOS command prompt:
+
+    cd C:\PubMed-Publications-Search-master
+
+Execute the PubMed Search Script by entering the following command into the DOS command prompt:
+
+    C:\Python34\python.exe search_pubmed.py
+    
