@@ -71,4 +71,14 @@ Open the pubmed_conf.xml file in a file editor by typing the following in the DO
 
 Modify the file name at **&lt;BiblioAnalysisSettings&gt;&lt;ClassifyMeSHTermsSettings&gt;&lt;MeSHDescriptorsFileName&gt;** to match the Descriptors MeSH XML file name downloaded in the previous step.  Also, modify the file name at **&lt;BiblioAnalysisSettings&gt;&lt;ClassifyMeSHTermsSettings&gt;&lt;MeSHQualifiersFileName&gt;** to match the Qualifiers MeSH XML file name downloaded in the previous step.
 
-### Executing the 
+### Executing the update_mesh_descriptors.py script
+
+In the DOS command prompt, type the following:
+
+    C:\Python34\python.exe C:\PubMed-Publications-Search-master\update_mesh_descriptors.py
+
+### Executing the generate_pajek_-_mesh_terms.py script
+
+In the DOS command prompt, type the following:
+
+    C:\Python34\python.exe C:\PubMed-Publications-Search-master\generate_pajek_-_mesh_terms.py
