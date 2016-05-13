@@ -37,6 +37,14 @@ Delete pubmed_conf.xml in _C:\PubMed-Publications-Search-master_.  You can do th
 
 Download the file at https://raw.githubusercontent.com/lmandres/MeSH-Analysis-Methodology/master/pubmed_conf.xml.  Save the file by right-clicking on the link, selecting **Save Link As**, and saving the file into _C:\PubMed-Publications-Search-master_.
 
+### Modify the pubmed_conf.xml settings file
+
+Open the pubmed_conf.xml file in a file editor by typing the following in the DOS command prompt:
+
+    write C:\PubMed-Publications-Search-master\pubmed_conf.xml
+
+Modify the email address at **<BiblioAnalysisSettings><SearchPubMedSettings><EMailAddress>** to an email address for a contact at institution in case the script does not query PubMed properly.
+
 ### Execute the PubMed Search Script
 
 Type the following into the DOS command prompt:
@@ -46,4 +54,21 @@ Type the following into the DOS command prompt:
 Execute the PubMed Search Script by entering the following command into the DOS command prompt:
 
     C:\Python34\python.exe search_pubmed.py
-    
+
+### Download MeSH Analysis Scripts and Supporting files
+
+Download the file at https://raw.githubusercontent.com/lmandres/MeSH-Analysis-Methodology/master/update_mesh_descriptors.py.  Save the file by right-clicking on the link, selecting **Save Link As**, and saving the file into _C:\PubMed-Publications-Search-master_.
+
+Download the file at https://raw.githubusercontent.com/lmandres/MeSH-Analysis-Methodology/master/generate_pajek_-_mesh_terms.py.  Save the file by right-clicking on the link, selecting **Save Link As**, and saving the file into _C:\PubMed-Publications-Search-master_.
+
+Download the current MeSH Terms file from NIH from https://www.nlm.nih.gov/mesh/download_mesh.html.  Save the files into _C:\PubMed-Publications-Search-master_.  The necessary files are the Descriptors MeSH XML file and the Qualifiers XML file.  The names for these files will vary but are generally in the format of **descXXXX.xml** and **qualXXXX.xml** where XXXX is the current year.
+
+### Modifying the pubmed_conf.xml settings file
+
+Open the pubmed_conf.xml file in a file editor by typing the following in the DOS command prompt:
+
+    write C:\PubMed-Publications-Search-master\pubmed_conf.xml
+
+Modify the file name at **<BiblioAnalysisSettings><ClassifyMeSHTermsSettings><MeSHDescriptorsFileName>** to match the Descriptors MeSH XML file name downloaded in the previous step.  Also, modify the file name at **<BiblioAnalysisSettings><ClassifyMeSHTermsSettings><MeSHQualifiersFileName>** to match the Qualifiers MeSH XML file name downloaded in the previous step.
+
+###
