@@ -23,4 +23,4 @@ Download the Zip file of the PubMed Search Script at https://github.com/lmandres
 
 Open a DOS command prompt and type the following command:
 
-    C:\SQLiteStudio\SQLiteStudio.exe
+    C:\SQLiteStudio\SQLiteStudio.exe C:\PubMed-Publications-Search-master\pubmed_db.sqlite
