@@ -10,5 +10,5 @@ The following programs need to be installed on a machine running Windows:
 
 - Python 3.4 or later.
 
-Download Python from https://www.python.org/downloads/ and install by running the executable.  These directions assume that the Python executable was installed in C:\Python34.
+Download Python from https://www.python.org/downloads/ and install by running the executable.  These directions assume that the Python executable was installed in _C:\Python34_.
 
