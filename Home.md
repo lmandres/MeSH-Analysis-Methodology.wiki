@@ -24,3 +24,6 @@ Download the Zip file of the PubMed Search Script at https://github.com/lmandres
 Open a DOS command prompt and type the following command:
 
     C:\SQLiteStudio\SQLiteStudio.exe C:\PubMed-Publications-Search-master\pubmed_db.sqlite
+
+In the opened database, right click on _tbl_Search_Persons_.  Select _Edit the table_ in the menu.  In the opened window, click the _Data_ tab to add the investigators into the table.  For each new row, a unique number needs to be entered for the columns _Search_Person_ID_ and _PERSON_ID_.
+
