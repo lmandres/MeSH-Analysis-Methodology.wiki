@@ -69,6 +69,6 @@ Open the pubmed_conf.xml file in a file editor by typing the following in the DO
 
     write C:\PubMed-Publications-Search-master\pubmed_conf.xml
 
-Modify the file name at **&lt;BiblioAnalysisSettings&gt;&lt;ClassifyMeSHTermsSettings&gt;&lt;MeSHDescriptorsFileName&gt;** to match the Descriptors MeSH XML file name downloaded in the previous step.  Also, modify the file name at **<BiblioAnalysisSettings><ClassifyMeSHTermsSettings><MeSHQualifiersFileName>** to match the Qualifiers MeSH XML file name downloaded in the previous step.
+Modify the file name at **&lt;BiblioAnalysisSettings&gt;&lt;ClassifyMeSHTermsSettings&gt;&lt;MeSHDescriptorsFileName&gt;** to match the Descriptors MeSH XML file name downloaded in the previous step.  Also, modify the file name at **&lt;BiblioAnalysisSettings&gt;&lt;ClassifyMeSHTermsSettings&gt;&lt;MeSHQualifiersFileName&gt;** to match the Qualifiers MeSH XML file name downloaded in the previous step.
 
-###
+### Executing the 
