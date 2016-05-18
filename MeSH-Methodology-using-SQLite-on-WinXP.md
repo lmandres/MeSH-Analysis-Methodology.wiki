@@ -1,4 +1,4 @@
-This page provides specific instructions on running the MeSH Terms Analysis Methodology Script using SQLite of WinXP described in _citation_.
+This page provides specific instructions on running the MeSH Terms Analysis Methodology Script using SQLite on WinXP described in _citation_.
 
 Please note that directions for installing and running this script are current as of 13 May 2016.  These directions have been tested on a Windows XP SP2 system.
 
