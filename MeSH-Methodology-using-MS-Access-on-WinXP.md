@@ -32,9 +32,9 @@ Open a DOS command prompt and type the following command:
 
     C:\PubMed-Publications-Search-master\pubmed_db.mdb
 
-In the opened database, right click on **tbl_Search_Persons**.  Select **Edit the table** in the menu.  In the opened window, click the **Data** tab to add the investigators into the table.  For each new row, a unique number needs to be entered for the columns **Search_Person_ID** and **PERSON_ID**.
+In the opened database, double click on **tbl_Search_Persons**.  In the opened window, add the investigators into the table.  For each new row, a unique number needs to be entered for the columns **Search_Person_ID** and **PERSON_ID**.
 
-![MS Access Screen Shot](https://raw.githubusercontent.com/lmandres/MeSH-Analysis-Methodology/master/sqlitestudio_screenshot_1.PNG)
+![MS Access Screen Shot](https://raw.githubusercontent.com/lmandres/MeSH-Analysis-Methodology/master/msaccess_screenshot_1.PNG)
 
 ### Replace the pubmed_conf.xml in the PubMed Search Script directory
 
