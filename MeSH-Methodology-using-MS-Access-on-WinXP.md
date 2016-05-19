@@ -77,6 +77,8 @@ Download the file at https://raw.githubusercontent.com/lmandres/MeSH-Analysis-Me
 
 Download the file at https://raw.githubusercontent.com/lmandres/MeSH-Analysis-Methodology/master/generate_pajek_-_mesh_terms.py.  Save the file by right-clicking on the link, selecting **Save Link As**, and saving the file into _C:\PubMed-Publications-Search-master_.
 
+Download the file at https://raw.githubusercontent.com/lmandres/MeSH-Analysis-Methodology/master/meshDescriptorTreeCategories.txt.  Save the file by right-clicking on the link, selecting **Save Link As**, and saving the file into _C:\PubMed-Publications-Search-master_.
+
 Download the current MeSH Terms file from NIH from https://www.nlm.nih.gov/mesh/download_mesh.html.  Save the files into _C:\PubMed-Publications-Search-master_.  The necessary files are the Descriptors MeSH XML file and the Qualifiers XML file.  The names for these files will vary but are generally in the format of **descXXXX.xml** and **qualXXXX.xml** where XXXX is the current year.
 
 ### Modifying the pubmed_conf.xml settings file
