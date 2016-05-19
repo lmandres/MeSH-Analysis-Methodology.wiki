@@ -7,12 +7,12 @@ Please note that directions for installing and running this script are current a
 The following programs need to be installed on a machine running Windows:
 
 - Python 3.4 or later.
-- Microsoft Access 2007 runtime or later
+- Microsoft Access 2000 or later
 - PyODBC
 
 Download Python from https://www.python.org/downloads/ and install by running the executable.  These directions assume that the Python executable was installed in _C:\Python34_.
 
-Microsoft Access needs to be installed on the computer for this script to work with Microsoft Access.  Alternatively, the Microsoft Access 2007 runtime can be downloaded from https://www.microsoft.com/en-us/download/details.aspx?id=4438 and install by running the executable.
+Microsoft Access needs to be installed on the computer for this script to work using the Microsoft Access database.
 
 Install PyODBC by opening a DOS command prompt and typing the following command:
 
@@ -22,15 +22,19 @@ Install PyODBC by opening a DOS command prompt and typing the following command:
 
 Download the Zip file of the PubMed Search Script at https://github.com/lmandres/PubMed-Publications-Search/archive/master.zip.  Extract the Zip file into the desired directory.  These directions assume that the PubMed Search Script was extracted to _C:\PubMed-Publications-Search-master_.
 
+### Download the Microsoft Access version of the PubMed Database
+
+Download the file at https://github.com/lmandres/MeSH-Analysis-Methodology/raw/master/pubmed_db.mdb.  Save the file by right-clicking on the link, selecting **Save Link As**, and saving the file into _C:\PubMed-Publications-Search-master_.
+
 ### Insert Investigators into the PubMed Search Database
 
 Open a DOS command prompt and type the following command:
 
-    C:\PubMed-Publications-Search-master\pubmed_db.sqlite
+    C:\PubMed-Publications-Search-master\pubmed_db.mdb
 
 In the opened database, right click on **tbl_Search_Persons**.  Select **Edit the table** in the menu.  In the opened window, click the **Data** tab to add the investigators into the table.  For each new row, a unique number needs to be entered for the columns **Search_Person_ID** and **PERSON_ID**.
 
-![SQLiteStudio Screen Shot](https://raw.githubusercontent.com/lmandres/MeSH-Analysis-Methodology/master/sqlitestudio_screenshot_1.PNG)
+![MS Access Screen Shot](https://raw.githubusercontent.com/lmandres/MeSH-Analysis-Methodology/master/sqlitestudio_screenshot_1.PNG)
 
 ### Replace the pubmed_conf.xml in the PubMed Search Script directory
 
