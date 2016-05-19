@@ -56,7 +56,7 @@ Modify the settings at **&lt;BiblioAnalysisSettings&gt;&lt;DatabaseConnection&gt
 
     <DatabaseConnection type="PyODBCDriver">
         <Driver>Microsoft Access Driver (*.mdb, *.accdb)</Driver>
-        <DBQ>pubmed_db.accdb</DBQ>
+        <DBQ>pubmed_db.mdb</DBQ>
     </DatabaseConnection>
 
 ### Execute the PubMed Search Script
