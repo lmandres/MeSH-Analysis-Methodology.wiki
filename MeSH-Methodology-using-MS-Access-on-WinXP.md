@@ -7,11 +7,16 @@ Please note that directions for installing and running this script are current a
 The following programs need to be installed on a machine running Windows:
 
 - Python 3.4 or later.
-- Microsoft Access runtime
+- Microsoft Access 2007 runtime or later
+- PyODBC
 
 Download Python from https://www.python.org/downloads/ and install by running the executable.  These directions assume that the Python executable was installed in _C:\Python34_.
 
-Download the Microsoft Access runtime from https://www.microsoft.com/en-us/download/details.aspx?id=50040 and install by running the executable.
+Microsoft Access needs to be installed on the computer for this script to work with Microsoft Access.  Alternatively, the Microsoft Access 2007 runtime can be downloaded from https://www.microsoft.com/en-us/download/details.aspx?id=4438 and install by running the executable.
+
+Install PyODBC by opening a DOS command prompt and typing the following command:
+
+    C:\Python34\python.exe -m pip install pyodbc
 
 ### Download the PubMed Search Script
 
@@ -21,7 +26,7 @@ Download the Zip file of the PubMed Search Script at https://github.com/lmandres
 
 Open a DOS command prompt and type the following command:
 
-    C:\SQLiteStudio\SQLiteStudio.exe C:\PubMed-Publications-Search-master\pubmed_db.sqlite
+    C:\PubMed-Publications-Search-master\pubmed_db.sqlite
 
 In the opened database, right click on **tbl_Search_Persons**.  Select **Edit the table** in the menu.  In the opened window, click the **Data** tab to add the investigators into the table.  For each new row, a unique number needs to be entered for the columns **Search_Person_ID** and **PERSON_ID**.
 
