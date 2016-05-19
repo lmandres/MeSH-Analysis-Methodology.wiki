@@ -50,7 +50,14 @@ Open the pubmed_conf.xml file in a file editor by typing the following in the DO
 
     write C:\PubMed-Publications-Search-master\pubmed_conf.xml
 
-Modify the email address at **&lt;BiblioAnalysisSettings&gt;&lt;SearchPubMedSettings&gt;&lt;EMailAddress&gt;** to an email address for a contact at institution in case the script does not query PubMed properly.
+Modify the email address at **&lt;BiblioAnalysisSettings&gt;&lt;SearchPubMedSettings&gt;&lt;EMailAddress&gt;** to an email address for a contact at the institution in case the script does not query PubMed properly.
+
+Modify the settings at **&lt;BiblioAnalysisSettings&gt;&lt;DatabaseConnection&gt;** to reflect the following:
+
+    <DatabaseConnection type="PyODBCDriver">
+        <Driver>Microsoft Access Driver (*.mdb, *.accdb)</Driver>
+        <DBQ>pubmed_db.accdb</DBQ>
+    </DatabaseConnection>
 
 ### Execute the PubMed Search Script
 
