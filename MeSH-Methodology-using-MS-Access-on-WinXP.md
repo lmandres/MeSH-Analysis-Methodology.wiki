@@ -36,6 +36,8 @@ In the opened database, double click on **tbl_Search_Persons**.  In the opened w
 
 ![MS Access Screen Shot](https://raw.githubusercontent.com/lmandres/MeSH-Analysis-Methodology/master/msaccess_screenshot_1.PNG)
 
+Close the PubMed Search database.
+
 ### Replace the pubmed_conf.xml in the PubMed Search Script directory
 
 Delete pubmed_conf.xml in _C:\PubMed-Publications-Search-master_.  You can do this in the DOS command prompt by typing:
@@ -67,7 +69,7 @@ Type the following into the DOS command prompt:
 
 Execute the PubMed Search Script by entering the following command into the DOS command prompt:
 
-    C:\Python34\python.exe search_pubmed.py
+    C:\Python34\python.exe C:\PubMed-Publications-Search-master\search_pubmed.py
 
 ### Download MeSH Analysis Scripts and Supporting files
 
